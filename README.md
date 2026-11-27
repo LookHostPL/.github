@@ -1,2 +1,1 @@
-# .github
-Repo .github to coś ✨specjalnego✨. "Sprawdźmy to" ~ AdBuster
+tu miało być readme, ale zostało przeniesione do profile.
