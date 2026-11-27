@@ -1,0 +1,2 @@
+# LookHost.pl
+Niedługo.
